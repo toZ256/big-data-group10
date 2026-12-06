@@ -1,0 +1,19 @@
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset mentah (>100 MB, melebihi batas file GitHub)
+*.zip
+data/raw/*
+!data/raw/.gitkeep
+
+# Output streaming & checkpoint runtime
+data/parquet/*
+!data/parquet/.gitkeep
+data/checkpoint/*
+!data/checkpoint/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
